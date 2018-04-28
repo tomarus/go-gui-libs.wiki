@@ -3,7 +3,7 @@ Exploring Go GUI Options
 
 For a well maintained list of GUI packages, see: https://github.com/avelino/awesome-go#gui
 
-This is a list of my personal explorations of Go GUI libs and packages during April 2018.
+This is a list of my personal explorations of some Go GUI libs and packages during 2018.
 
 This list is biased towards feature-rich cross platform native GUI kits offering lots of widgets and features out of the box. There are lots more webviews or js/css packages, but i didn't research them as they lay less in my area of interest.
 
