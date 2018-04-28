@@ -13,7 +13,8 @@ Conclusion: Not a single package is as feature rich and nice looking as Qt. But 
 
 ## [go-imgui](https://github.com/kdrag0n/go-imgui)
 
-* Pros: Very complete and awesome
+* Bindings package for [dear imGui](https://github.com/ocornut/imgui)
+* Pros: [dear imGui](https://github.com/ocornut/imgui) itself it very complete and awesome.
 * Cons: Couldn't get go-imgui to work, might be due to newer go versions.
 * More Screenshots & Awesome Galleries: https://github.com/ocornut/imgui/issues/1607
 
@@ -22,6 +23,7 @@ Conclusion: Not a single package is as feature rich and nice looking as Qt. But 
 
 ## [nuklear](https://github.com/golang-ui/nuklear)
 
+* Bindings package for [nuklear](https://github.com/vurtun/nuklear)
 * Pros: Actively maintained, looks promising, easier to setup than go-imgui
 * Cons: Newer and less features than imgui
 * More Screenshots: https://github.com/vurtun/nuklear
@@ -30,8 +32,9 @@ Conclusion: Not a single package is as feature rich and nice looking as Qt. But 
 
 ## [nanogui-go](https://github.com/gianpaolog/nanogui-go)
 
+* This is a port of [nanogui](https://github.com/wjakob/nanogui)
 * Pros: Looks nice
-* Cons: This port doesn't seem that really maintained, but nanogui itself does.
+* Cons: This port doesn't seem that really maintained, but [nanogui](https://github.com/wjakob/nanogui) itself does.
 
 ![](https://github.com/wjakob/nanogui/raw/master/resources/screenshot.png)
 
