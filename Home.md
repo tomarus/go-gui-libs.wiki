@@ -31,7 +31,7 @@ Conclusion: Not a single package is as feature rich and nice looking as Qt. But 
 ## [nanogui-go](https://github.com/gianpaolog/nanogui-go)
 
 * Pros: Looks nice
-* Cons: Not really maintained
+* Cons: This port doesn't seem that really maintained, but nanogui itself does.
 
 ![](https://github.com/wjakob/nanogui/raw/master/resources/screenshot.png)
 
