@@ -22,7 +22,7 @@ Conclusion: Not a single package is as feature rich and nice looking as Qt. But 
 
 ## [nuklear](https://github.com/golang-ui/nuklear)
 
-* Pros: Actively maintained, looks promising
+* Pros: Actively maintained, looks promising, easier to setup than go-imgui
 * Cons: Newer and less features than imgui
 * More Screenshots: https://github.com/vurtun/nuklear
 
