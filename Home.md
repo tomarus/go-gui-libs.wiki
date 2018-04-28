@@ -1,11 +1,129 @@
-Welcome to the go-gui-libs wiki!
+Exploring Go GUI Options
+========================
 
-[[OpenGL/SDL/GPU Based|gpu]]
+For a well maintained list of GUI packages, see: https://github.com/avelino/awesome-go#gui
 
-[[Javascript Based|js]]
+This is a list of my personal explorations of Go GUI libs and packages during April 2018.
 
-[[QT Based|qt]]
+This list is biased towards feature-rich cross platform native GUI kits offering lots of widgets and features out of the box. There are lots more webviews or js/css packages, but i didn't research them as they lay less in my area of interest.
 
-[[GO Native|native]]
+Conclusion: Not a single package is as feature rich and nice looking as Qt. But using Qt has severe licensing limitations when building closed-source commercial apps. If you don't mind an oldfashioned look you might want to use the Wx and GTK packages. Newer JS/CSS packages might provide more flexibility and modernism, but come with less widgets out of the box, and you really still need html/js/css skills most of the time. The platform native ui toolkit from Andlabs looks promising, but needs a lot of work and only has the most basic widgets. 
 
-[[Others|others]]
+# OpenGL/SDL/GPU Based
+
+## [go-imgui](https://github.com/kdrag0n/go-imgui)
+
+* Pros: Very complete and awesome
+* Cons: Couldn't get go-imgui to work, might be due to newer go versions.
+* More Screenshots & Awesome Galleries: https://github.com/ocornut/imgui/issues/1607
+
+![](https://cloud.githubusercontent.com/assets/8225057/20628927/33e14cac-b329-11e6-80f6-9524e93b048a.png)
+![](https://raw.githubusercontent.com/wiki/ocornut/imgui/web/v160/editor_white.png)
+
+## [nuklear](https://github.com/golang-ui/nuklear)
+
+* Pros: Actively maintained, looks promising
+* Cons: Newer and less features than imgui
+* More Screenshots: https://github.com/vurtun/nuklear
+
+![](https://cloud.githubusercontent.com/assets/8057201/13538243/b04acd4c-e249-11e5-8fd2-ad7744a5b446.png)
+
+## [nanogui-go](https://github.com/gianpaolog/nanogui-go)
+
+* Pros: Looks nice
+* Cons: Not really maintained
+
+![](https://github.com/wjakob/nanogui/raw/master/resources/screenshot.png)
+
+## [eweygewey](https://github.com/tbogdala/eweygewey)
+
+* Pros: Looks promising
+* Cons: Not really actively developed.
+
+![](https://raw.githubusercontent.com/tbogdala/eweygewey/master/examples/screenshots/basic_ss_0.jpg)
+
+## [GXUI](https://github.com/nelsam/gxui)
+
+* Pros: Someone actually willing to try to maintain and fork this
+* Cons: Not really maintained, looks like crap.
+
+![](http://s.chiparus.org/3/3700a3b095fdc249.png)
+
+
+# Javascript/CSS/Electron Based
+
+## [vecty](https://github.com/gopherjs/vecty)
+
+* [Projects using Vecty](https://github.com/gopherjs/vecty/blob/master/doc/projects-using-vecty.md)
+* [Example Vecty Project](https://github.com/gopherjs/vecty/tree/master/example)
+* Pros: Actively maintained, React-like, clean interface, GopherJS
+* Cons: You still need to tweak a lot ui/style-wise
+* Screenshot is taken from [qlql](https://github.com/gernest/qlql)
+
+![](https://github.com/gernest/qlql/raw/master/qlql.png)
+
+## [Astilectron](https://github.com/asticode/go-astilectron/)
+
+* Pros: Actively maintained, modern project, has packaging + bundling support.
+* Cons: Javascript/CSS, comes without actual widgets for a GUI
+
+![](https://raw.githubusercontent.com/asticode/go-astilectron-demo/master/screenshot.png)
+
+## [app](https://github.com/murlokswarm/app)
+
+* Platform: OSX/Web
+* Pros: Active development
+* Cons: No windows/linux support
+
+![](https://github.com/murlokswarm/app/wiki/assets/hello.gif)
+
+# QT Based
+
+## [therecipe/qt](https://github.com/therecipe/qt)
+
+* License: LGPL
+* Has Packaging & Bundling Support
+* Pros: Pretty much your only option for decent GUIs as of today
+* Cons: License restrictions, no commercial license available, can be used for open-source projects only, see [FAQ](https://github.com/therecipe/qt/wiki/FAQ#licensing-1)
+* Notes: See an example project using hot reloading of qml files at https://github.com/amlwwalker/got-qt
+
+![](http://s.chiparus.org/4/41aa0363769eca2a.png)
+
+## [go-qml](https://github.com/go-qml/qml)
+
+* License: LGPL
+* Cons: License restrictions, very outdated but a lot of new forks are available.
+* Screenshot from old example by me https://github.com/tomarus/gohmap
+
+![](https://camo.githubusercontent.com/546f2517d9bef13a6a8a4b3af7a48bc79d05762a/687474703a2f2f732e63686970617275732e6f72672f372f376435623535313465316261663534342e706e67)
+
+# Native Libraries
+
+## [andlabs ui](https://github.com/andlabs/ui)
+
+* Platform: Native
+* Pros: Platform native, linux/win/osx
+* Cons: Mixed activity, small team, has only basic widgets but much potential.
+* More Screenshots: https://github.com/andlabs/libui
+
+![](https://github.com/andlabs/libui/raw/master/examples/controlgallery/darwin.png)
+
+# Other Platforms
+
+## [wxgo](https://github.com/dontpanic92/wxGo)
+
+* Platform: wxWidgets
+* License: Custom wxWindows license
+
+![](https://github.com/dontpanic92/wxGo/raw/master/examples/screenshot.jpg)
+
+## [walk](https://github.com/lxn/walk)
+
+* Platform: Windows Only
+* Examples: https://github.com/lxn/walk/tree/master/examples
+
+![](https://camo.githubusercontent.com/ac1992d5d6bdaa0091b757fdaed23094c9c64b8f/687474703a2f2f692e696d6775722e636f6d2f6c5572674532512e706e67)
+
+## [gotk3](https://github.com/gotk3/gotk3)
+
+* Platform: GTK
