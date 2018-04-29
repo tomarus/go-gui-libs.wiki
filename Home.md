@@ -1,3 +1,4 @@
+<a name="index"></a>
 A visual exploration of Go GUI Options
 ======================================
 
