@@ -28,7 +28,9 @@ See also [awesome-go](https://github.com/avelino/awesome-go#gui) for a nicely ma
 * Cons: Newer and less features than imgui
 * More Screenshots: https://github.com/vurtun/nuklear
 
+![](https://cloud.githubusercontent.com/assets/8057201/13538240/acd96876-e249-11e5-9547-5ac0b19667a0.png)
 ![](https://cloud.githubusercontent.com/assets/8057201/13538243/b04acd4c-e249-11e5-8fd2-ad7744a5b446.png)
+![](https://cloud.githubusercontent.com/assets/8057201/9976995/e81ac04a-5ef7-11e5-872b-acd54fbeee03.gif)
 
 ## [nanogui-go](https://github.com/gianpaolog/nanogui-go)
 
@@ -60,6 +62,8 @@ See also [awesome-go](https://github.com/avelino/awesome-go#gui) for a nicely ma
 * Pros: Actively developed, has business customers.
 * Cons: html/css based.
 
+![](https://camo.githubusercontent.com/19ca28916968c6e99f229ed8cd3ff188c34b505b/687474703a2f2f7363697465722e636f6d2f73637265656e73686f74732f736c6964652d6e6f72746f6e3336302e706e67)
+![](https://camo.githubusercontent.com/734b574069da7fc4a7a7d6299811907d1b704048/687474703a2f2f7363697465722e636f6d2f73637265656e73686f74732f736c6964652d6e6f72746f6e2d6e69732e706e67)
 ![](https://camo.githubusercontent.com/535e708269b5ff8d34c3f6546e903b1347c8e120/687474703a2f2f7363697465722e636f6d2f73637265656e73686f74732f736c6964652d63617264696f2e706e67)
 
 ## [vecty](https://github.com/gopherjs/vecty)
@@ -76,8 +80,10 @@ See also [awesome-go](https://github.com/avelino/awesome-go#gui) for a nicely ma
 
 * Pros: Actively maintained, modern project, has packaging + bundling support.
 * Cons: Javascript/CSS, comes without actual widgets for a GUI
+* 2nd screenshot from [GroupMatcher](https://github.com/veecue/GroupMatcher) build using astilectron.
 
 ![](https://raw.githubusercontent.com/asticode/go-astilectron-demo/master/screenshot.png)
+![](https://user-images.githubusercontent.com/21169289/27876279-cae46774-61b6-11e7-8f09-176ff8bbe598.PNG)
 
 ## [app](https://github.com/murlokswarm/app)
 
@@ -98,6 +104,7 @@ See also [awesome-go](https://github.com/avelino/awesome-go#gui) for a nicely ma
 * Notes: See an example project using hot reloading of qml files at https://github.com/amlwwalker/got-qt
 
 ![](http://s.chiparus.org/4/41aa0363769eca2a.png)
+![](https://doc.qt.io/qt-5/images/dockwidgets-example.png)
 
 ## [go-qml](https://github.com/go-qml/qml)
 
@@ -117,6 +124,7 @@ See also [awesome-go](https://github.com/avelino/awesome-go#gui) for a nicely ma
 * More Screenshots: https://github.com/andlabs/libui
 
 ![](https://github.com/andlabs/libui/raw/master/examples/controlgallery/darwin.png)
+![](https://github.com/andlabs/libui/raw/master/examples/controlgallery/windows.png)
 
 # Other Platforms
 
