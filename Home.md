@@ -102,6 +102,7 @@ See also [awesome-go](https://github.com/avelino/awesome-go#gui) for a nicely ma
 * Pros: Pretty much your only option for decent GUIs as of today
 * Cons: License restrictions, no commercial license available, can be used for open-source projects only, see [FAQ](https://github.com/therecipe/qt/wiki/FAQ#licensing-1)
 * Notes: See an example project using hot reloading of qml files at https://github.com/amlwwalker/got-qt
+* 2nd screenshot from [Qt](https://doc.qt.io/qt-5/index.html) website.
 
 ![](http://s.chiparus.org/4/41aa0363769eca2a.png)
 ![](https://doc.qt.io/qt-5/images/dockwidgets-example.png)
