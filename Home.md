@@ -9,7 +9,7 @@ Conclusion: Not a single package is as feature rich and nice looking as Qt. But 
 
 See also [awesome-go](https://github.com/avelino/awesome-go#gui) for a nicely maintained list of GUI packages.
 
-# OpenGL/SDL/GPU Based
+# OpenGL/SDL/Immediate Mode/GPU Based
 
 ## [go-imgui](https://github.com/kdrag0n/go-imgui)
 
