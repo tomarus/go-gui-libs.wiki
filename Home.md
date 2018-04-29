@@ -120,8 +120,8 @@ See also [awesome-go](https://github.com/avelino/awesome-go#gui) for a nicely ma
 
 ## [andlabs ui](https://github.com/andlabs/ui)
 
-* Platform: Native
-* Pros: Platform native, linux/win/osx
+* Platform: Native Windows/OSX, GTK on linux.
+* Pros: Platform native, linux/win/osx.
 * Cons: Mixed activity, small team, has only basic widgets but much potential.
 * More Screenshots: https://github.com/andlabs/libui
 
