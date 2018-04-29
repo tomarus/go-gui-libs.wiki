@@ -1,5 +1,5 @@
-Exploring Go GUI Options
-========================
+A visual exploration of Go GUI Options
+======================================
 
 This is a list of my personal explorations of some Go GUI libs and packages during 2018.
 
