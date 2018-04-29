@@ -55,6 +55,13 @@ See also [awesome-go](https://github.com/avelino/awesome-go#gui) for a nicely ma
 
 # Javascript/CSS/Electron Based
 
+## [go-sciter](https://github.com/sciter-sdk/go-sciter)
+
+* Pros: Actively developed, has business customers.
+* Cons: html/css based.
+
+![](https://camo.githubusercontent.com/535e708269b5ff8d34c3f6546e903b1347c8e120/687474703a2f2f7363697465722e636f6d2f73637265656e73686f74732f736c6964652d63617264696f2e706e67)
+
 ## [vecty](https://github.com/gopherjs/vecty)
 
 * [Projects using Vecty](https://github.com/gopherjs/vecty/blob/master/doc/projects-using-vecty.md)
