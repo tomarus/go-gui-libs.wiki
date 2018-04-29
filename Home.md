@@ -4,7 +4,7 @@ A visual exploration of Go GUI Options
 
 This is a list of my personal explorations of some Go GUI libs and packages during 2018.
 
-This list is biased towards feature-rich cross platform native GUI kits offering lots of widgets and features out of the box. There are lots more webviews or js/css packages, but i didn't research them as they lay less in my area of interest.
+This list is biased towards feature-rich cross platform native GUI kits offering lots of widgets and features out of the box. There are a lot more webviews/html/js/css packages, but i didn't research them as they are not in my area of interest.
 
 Conclusion: Not a single package is as feature rich and nice looking as Qt. But using Qt has severe licensing limitations when building closed-source commercial apps. If you don't mind an oldfashioned look you might want to use the Wx and GTK packages. Newer JS/CSS packages might provide more flexibility and modernism, but come with less widgets out of the box, and you really still need html/js/css skills most of the time. The platform native ui toolkit from Andlabs looks promising but only supports basic widgets, good enough for a lot of smaller apps. 
 
