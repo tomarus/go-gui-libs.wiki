@@ -58,8 +58,9 @@ See also [awesome-go](https://github.com/avelino/awesome-go#gui) for a nicely ma
 
 ## [go-sciter](https://github.com/sciter-sdk/go-sciter)
 
-* Pros: Actively developed, has business customers.
-* Cons: html/css based.
+* Bindings package for [sciter](https://sciter.com/)
+* Pros: Actively developed, based on [sciter](https://sciter.com/) which has business customers.
+* Cons: html/css based, might have a [commercial license](https://sciter.com/prices/)
 
 ![](https://camo.githubusercontent.com/19ca28916968c6e99f229ed8cd3ff188c34b505b/687474703a2f2f7363697465722e636f6d2f73637265656e73686f74732f736c6964652d6e6f72746f6e3336302e706e67)
 ![](https://camo.githubusercontent.com/734b574069da7fc4a7a7d6299811907d1b704048/687474703a2f2f7363697465722e636f6d2f73637265656e73686f74732f736c6964652d6e6f72746f6e2d6e69732e706e67)
