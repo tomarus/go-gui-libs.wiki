@@ -54,8 +54,7 @@ See also [awesome-go](https://github.com/avelino/awesome-go#gui) for a nicely ma
 
 ![](http://s.chiparus.org/3/3700a3b095fdc249.png)
 
-
-# Javascript/CSS/Electron Based
+# HTML/Javascript/CSS/Electron Based
 
 ## [go-sciter](https://github.com/sciter-sdk/go-sciter)
 
