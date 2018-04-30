@@ -15,7 +15,7 @@ See also [awesome-go](https://github.com/avelino/awesome-go#gui) for a nicely ma
 ## [go-imgui](https://github.com/kdrag0n/go-imgui)
 
 * Bindings package for [dear imGui](https://github.com/ocornut/imgui)
-* Pros: [dear imGui](https://github.com/ocornut/imgui) itself it very complete and awesome.
+* Pros: [dear imGui](https://github.com/ocornut/imgui) itself is very complete and awesome.
 * Cons: Couldn't get go-imgui to work, might be due to newer go versions.
 * More Screenshots & Awesome Galleries: https://github.com/ocornut/imgui/issues/1607
 
