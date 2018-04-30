@@ -10,6 +10,16 @@ Conclusion: Not a single package is as feature rich and nice looking as Qt. But 
 
 See also [awesome-go](https://github.com/avelino/awesome-go#gui) for a nicely maintained list of GUI packages.
 
+### Index
+
+* [OpenGL/SDL/Immediate Mode/GPU Based](#im)
+* [HTML/Javascript/CSS/Electron Based](#js)
+* [Qt Based](#qt)
+* [Native Libraries](#native)
+* [Other Platforms](#other)
+* [Bonus: Terminal Based (TUI)](#tui)
+
+<a name="im"></a>
 # OpenGL/SDL/Immediate Mode/GPU Based
 
 ## [go-imgui](https://github.com/kdrag0n/go-imgui)
@@ -55,6 +65,7 @@ See also [awesome-go](https://github.com/avelino/awesome-go#gui) for a nicely ma
 
 ![](http://s.chiparus.org/3/3700a3b095fdc249.png)
 
+<a name="js"></a>
 # HTML/Javascript/CSS/Electron Based
 
 ## [go-sciter](https://github.com/sciter-sdk/go-sciter)
@@ -94,6 +105,7 @@ See also [awesome-go](https://github.com/avelino/awesome-go#gui) for a nicely ma
 
 ![](https://github.com/murlokswarm/app/wiki/assets/hello.gif)
 
+<a name="qt"></a>
 # QT Based
 
 ## [therecipe/qt](https://github.com/therecipe/qt)
@@ -116,6 +128,7 @@ See also [awesome-go](https://github.com/avelino/awesome-go#gui) for a nicely ma
 
 ![](https://camo.githubusercontent.com/546f2517d9bef13a6a8a4b3af7a48bc79d05762a/687474703a2f2f732e63686970617275732e6f72672f372f376435623535313465316261663534342e706e67)
 
+<a name="native"></a>
 # Native Libraries
 
 ## [andlabs ui](https://github.com/andlabs/ui)
@@ -128,6 +141,7 @@ See also [awesome-go](https://github.com/avelino/awesome-go#gui) for a nicely ma
 ![](https://github.com/andlabs/libui/raw/master/examples/controlgallery/darwin.png)
 ![](https://github.com/andlabs/libui/raw/master/examples/controlgallery/windows.png)
 
+<a name="other"></a>
 # Other Platforms
 
 ## [wxgo](https://github.com/dontpanic92/wxGo)
@@ -147,3 +161,33 @@ See also [awesome-go](https://github.com/avelino/awesome-go#gui) for a nicely ma
 ## [gotk3](https://github.com/gotk3/gotk3)
 
 * Platform: GTK
+
+<a name="tui"></a>
+# Bonus: Terminal Based (TUI)
+
+## [tview](https://github.com/rivo/tview)
+
+* High level TUI implementation using [tcell](https://github.com/gdamore/tcell)
+* Pros: All you need, has window management and text input support.
+* Cons: No charts support.
+
+![](https://github.com/rivo/tview/raw/master/tview.gif)
+
+## [termui](https://github.com/gizak/termui)
+
+* Pros: Has charts support.
+* Cons: Lacks text input.
+
+![](https://github.com/gizak/termui/raw/master/_example/dashboard.gif)
+
+## [gocui](https://github.com/jroimartin/gocui)
+
+* [Projects using gocui](https://github.com/jroimartin/gocui#projects-using-gocui)
+
+![](https://cloud.githubusercontent.com/assets/1223476/19418932/63645052-93ce-11e6-867c-da5e97e37237.png)
+
+## [tui-go](https://github.com/marcusolsson/tui-go)
+
+* Also based on [tcell](https://github.com/gdamore/tcell), Inspired by Qt
+
+![](https://github.com/marcusolsson/tui-go/raw/master/example/chat/screenshot.png)
