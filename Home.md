@@ -167,6 +167,8 @@ See also [awesome-go](https://github.com/avelino/awesome-go#gui) for a nicely ma
 <a name="tui"></a>
 # Bonus: Terminal Based (TUI)
 
+See [this blog post](https://appliedgo.net/tui/) for a better comparison of TUI's.
+
 ## [tview](https://github.com/rivo/tview)
 
 * High level TUI implementation using [tcell](https://github.com/gdamore/tcell)
