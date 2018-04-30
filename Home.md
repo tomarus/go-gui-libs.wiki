@@ -180,7 +180,7 @@ See [this blog post](https://appliedgo.net/tui/) for a better comparison of TUI'
 ## [termui](https://github.com/gizak/termui)
 
 * Pros: Has charts support.
-* Cons: Lacks text input.
+* Cons: Lacks text input, not maintained, you need a fork to get it running.
 
 ![](https://github.com/gizak/termui/raw/master/_example/dashboard.gif)
 
