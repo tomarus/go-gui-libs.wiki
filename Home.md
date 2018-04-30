@@ -162,6 +162,8 @@ See also [awesome-go](https://github.com/avelino/awesome-go#gui) for a nicely ma
 
 * Platform: GTK
 
+![](https://a.fsdn.com/con/app/proj/gtk-mingw/screenshots/Glade-3.png)
+
 <a name="tui"></a>
 # Bonus: Terminal Based (TUI)
 
