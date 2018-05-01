@@ -128,6 +128,11 @@ See also [awesome-go](https://github.com/avelino/awesome-go#gui) for a nicely ma
 
 ![](https://camo.githubusercontent.com/546f2517d9bef13a6a8a4b3af7a48bc79d05762a/687474703a2f2f732e63686970617275732e6f72672f372f376435623535313465316261663534342e706e67)
 
+## [qt.go](https://github.com/kitech/qt.go)
+
+* Another Qt bindings package for Go.
+* Cons: Also LGPL
+
 <a name="native"></a>
 # Native Libraries
 
