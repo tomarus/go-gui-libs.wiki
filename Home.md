@@ -146,6 +146,13 @@ See also [awesome-go](https://github.com/avelino/awesome-go#gui) for a nicely ma
 ![](https://github.com/andlabs/libui/raw/master/examples/controlgallery/darwin.png)
 ![](https://github.com/andlabs/libui/raw/master/examples/controlgallery/windows.png)
 
+## [duit](https://github.com/mjl-/duit)
+
+* Pros: Crossplatform
+* Cons: Needs some dependencies
+
+![](https://camo.githubusercontent.com/978c66373dd4717d8808047750d07e59f567af6c/68747470733a2f2f7777772e75656265722e6e65742f77686f2f6d6a6c2f66696c65732f647569742e706e67)
+
 <a name="other"></a>
 # Other Platforms
 
